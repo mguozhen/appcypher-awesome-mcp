@@ -510,6 +510,7 @@ See [Helpful Tools & Utilities](#helpful-tools-&-utilities) section for tools to
 
 ### Server Managers
 
+- <img src="https://www.google.com/s2/favicons?domain=github.com&sz=32" height="14" alt="multi-platform-publisher Logo" /> [Multi-Platform Publisher](https://github.com/mguozhen/multi-platform-publisher) - Write once, publish everywhere — adapts a single source into platform-native posts for X/Twitter (threads), LinkedIn (paragraphs), WeChat (HTML drafts), and Xiaohongshu (emoji + tags) in one MCP call.
 - [mcp-get](https://github.com/michaellatman/mcp-get) - CLI tool for installing and managing MCP servers. Simplifies server installation and configuration for Claude Desktop.
   - Supports NPM-based servers
   - Automatic configuration generation
